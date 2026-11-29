@@ -19,8 +19,6 @@ The objective of this project is to build a cloud-based Security Operations Cent
 
 ## Tools Used
 
-[Add tools and technologies as you use them.]
-
 -
 
 ## Steps
