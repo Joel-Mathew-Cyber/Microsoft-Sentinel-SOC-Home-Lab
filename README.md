@@ -24,5 +24,6 @@ The objective of this project is to build a cloud-based Security Operations Cent
 -
 
 ## Steps
+<img width="1507" height="864" alt="Screenshot 2026-11-28 at 9 17 08 PM" src="https://github.com/user-attachments/assets/9eec5c15-1499-4b6e-981d-859efb7d8deb" />
 
 [Document each step of the project as you complete it. Include screenshots and explanations.]
