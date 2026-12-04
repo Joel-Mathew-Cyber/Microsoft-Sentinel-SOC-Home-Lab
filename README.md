@@ -17,6 +17,7 @@ The objective of this project is to build a cloud-based Security Operations Cent
 - Identifying suspicious activity and unauthorized login attempts.
 - Creating security dashboards and visualizing attack patterns.
 - Developing hands-on experience in threat detection and security monitoring.
+- - Strengthening technical documentation and troubleshooting skills.
 
 ## Tools Used
 
