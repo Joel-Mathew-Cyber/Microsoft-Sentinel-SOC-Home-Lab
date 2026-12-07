@@ -16,6 +16,7 @@ The objective of this project is to build a cloud-based Security Operations Cent
 - Collecting, ingesting, and analyzing Windows security event logs.
 - Using Kusto Query Language (KQL) to query and investigate security logs.
 - Identifying suspicious activity and unauthorized login attempts.
+- Configuring network security groups (NSGs) and understanding firewall rules.
 - Creating security dashboards and visualizing attack patterns.
 - Developing hands-on experience in threat detection and security monitoring.
 - Strengthening technical documentation and troubleshooting skills.
